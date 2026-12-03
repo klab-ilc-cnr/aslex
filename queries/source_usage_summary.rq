@@ -1,9 +1,0 @@
-PREFIX aslex: <https://w3id.org/aslex/>
-PREFIX dcterms: <http://purl.org/dc/terms/>
-SELECT ?source ?title (COUNT(?usage) AS ?usages) (SUM(?frequency) AS ?recordedOccurrences)
-WHERE {
- ?usage a aslex:SourceUsage ; aslex:source ?source ; aslex:frequency ?frequency .
- ?source dcterms:title ?title .
-}
-GROUP BY ?source ?title
-ORDER BY ?source
