@@ -1,7 +1,7 @@
 {
   "resource": "ASLex",
   "version_planned": "1.0",
-  "status": "pre_release_candidate_not_published",
+  "status": "distribution_candidate_awaiting_public_activation",
   "prepared_date": "2026-11-23",
   "authors": [
     "Francesca Cristiano",
@@ -98,5 +98,12 @@
     "source_datasets_redistributed": false,
     "additional_review_deferred_by_project_lead": true,
     "legal_clearance_claimed": false
+  },
+  "public_documentation_prepared_date": "2026-12-03",
+  "distribution_integrity_previous_check": {
+    "commit": "f9330ad209bc9d8f7aba131c73a4dd247bab4705",
+    "verified_staging_files": 25,
+    "verified_core_hashes": 21,
+    "tree": "cb676c7003e97810451744af730df83ef7d2c5f6"
   }
 }

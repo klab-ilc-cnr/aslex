@@ -1,10 +1,10 @@
-# ASLex v1.0 — draft release notes
+# ASLex v1.0 — release notes
 
-**Pre-release draft. Not a published release.** Use the text below after all release gates are satisfied. Replace planned metadata only with verified, effective values; do not publish this draft heading as the final release title.
+The release date and any DOI are recorded in the version-specific release record when assigned.
 
 ## ASLex v1.0
 
-First public version of ASLex — A Diachronic and Multilingual Computational Lexicon of Antisemitism.
+First distribution version of ASLex — A Diachronic and Multilingual Computational Lexicon of Antisemitism.
 
 Authors: Francesca Cristiano, Emiliano Giovannetti, Davide Saponaro. Technical hosting: GitHub KLAB.
 
@@ -23,11 +23,11 @@ RDFLib parsing and all seven SPARQL queries passed validation on 2 December 2026
 
 The selected dataset license is CC BY 4.0 International, limited to original ASLex material and rights the licensors can grant. No source corpora, source documents, original posts, internal MASTER or conversion software are distributed. See LICENSE-DATA.md and docs/SOURCES.md for scope and provenance. The internal validation script and workflow are not distributed; the SHACL profile and reports are included under the original ASLex material scope.
 
-Proposed citation format (finalize on release):
+Citation format (use the actual publication year and version-specific URL from the release record):
 
 Cristiano, Francesca, Emiliano Giovannetti, and Davide Saponaro. [actual publication year]. *ASLex — A Diachronic and Multilingual Computational Lexicon of Antisemitism*. Version 1.0. Dataset. [verified version-specific release URL or assigned DOI].
 
-Planned release tag: v1.0. Planned release URL: https://github.com/klab-ilc-cnr/aslex/releases/tag/v1.0. Planned landing page: https://klab-ilc-cnr.github.io/aslex/. Publication date and DOI are not yet assigned; persistent namespace registration is not yet verified.
+Version tag: v1.0. Release record: https://github.com/klab-ilc-cnr/aslex/releases. Landing page target: https://klab-ilc-cnr.github.io/aslex/. Persistent namespace registration is not yet verified.
 
 ### Data integrity
 

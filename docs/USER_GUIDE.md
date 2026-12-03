@@ -1,6 +1,6 @@
 # Using ASLex: a short guide for researchers
 
-**Status:** v1.0 pre-release candidate; not yet publicly available.
+**Version:** 1.0.
 
 ## What can I investigate?
 
@@ -54,10 +54,10 @@ For themes, run [recurring_word_themes.rq](../queries/recurring_word_themes.rq) 
 
 ## How to cite
 
-Use the author order and dataset title in [CITATION.cff](../CITATION.cff). When the release is available, cite its version-specific URL and publication date (and DOI only if assigned). Until then the metadata are provisional; do not cite a planned URL as an active release. Cite underlying sources independently when discussing their content. See [license scope](../LICENSE-DATA.md).
+Use the author order and dataset title in [CITATION.cff](../CITATION.cff). Cite the version-specific release URL and effective publication date from the release record (and DOI only if assigned). Cite underlying sources independently when discussing their content. See [license scope](../LICENSE-DATA.md).
 
 ## Interpretation and feedback
 
-The resource contains historical and contemporary hostile language for research purposes; inclusion is not endorsement. Structural validation does not establish that all lexical interpretations or frequencies are correct. The technical maintainer is Emiliano Giovannetti (GitHub `tarnisil`); use GitHub Issues once enabled. Do not submit identifiable social-media posts or other restricted source materials in public reports.
+The resource contains historical and contemporary hostile language for research purposes; inclusion is not endorsement. Structural validation does not establish that all lexical interpretations or frequencies are correct. The technical maintainer is Emiliano Giovannetti (GitHub `tarnisil`); use GitHub Issues. Do not submit identifiable social-media posts or other restricted source materials in public reports.
 
 The published validation material consists of the SHACL profile and reports, rather than the internal validation script or automation. The profile can be used with a standard SHACL validator against the Turtle graph.
