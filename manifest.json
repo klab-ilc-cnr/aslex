@@ -91,5 +91,12 @@
   "distribution_scope": "RDF, original documentation, query examples, SHACL profile and validation reports; no internal software or workflows",
   "distribution_scope_approved_date": "2026-12-03",
   "validation_software_included": false,
-  "validation_report_provenance": "Private development archive; historical commit and workflow references are retained for traceability, not promised as publicly accessible."
+  "validation_report_provenance": "Private development archive; historical commit and workflow references are retained for traceability, not promised as publicly accessible.",
+  "upstream_rights_project_decision": {
+    "date": "2026-12-03",
+    "status": "proceed_with_lexical_research_output_only",
+    "source_datasets_redistributed": false,
+    "additional_review_deferred_by_project_lead": true,
+    "legal_clearance_claimed": false
+  }
 }
