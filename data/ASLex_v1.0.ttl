@@ -1,0 +1,2811 @@
+@prefix aslex: <https://w3id.org/aslex/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+aslex:SourceUsage a rdfs:Class ;
+    rdfs:label "Aggregated source-specific lexical usage"@en .
+
+aslex: rdfs:label "ASLex — multilingual lexical resource for the study of antisemitic language"@en ;
+    dcterms:description "Multilingual RDF lexical resource documenting antisemitic language in Italian, English and Arabic, with lexical entries linked to documentary sources and aggregated source-specific usage records."@en .
+
+<https://w3id.org/aslex/concept/source-type/CORPUS> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/source-type> ;
+    skos:notation "CORPUS" ;
+    skos:prefLabel "Corpus"@en .
+
+aslex:editionStatement a rdf:Property ;
+    rdfs:label "Curated description of the analysed edition or file"@en ;
+    rdfs:domain dcterms:BibliographicResource ;
+    rdfs:range rdfs:Literal .
+
+aslex:englishGloss a rdf:Property ;
+    rdfs:label "English explanatory gloss (not a translation link)"@en ;
+    rdfs:domain ontolex:LexicalEntry ;
+    rdfs:range rdfs:Literal .
+
+aslex:frequency a rdf:Property ;
+    rdfs:label "Single recorded frequency in source"@en ;
+    rdfs:domain aslex:SourceUsage ;
+    rdfs:range xsd:nonNegativeInteger .
+
+aslex:lexicalEntry a rdf:Property ;
+    rdfs:label "Lexical entry involved in an aggregated usage"@en ;
+    rdfs:domain aslex:SourceUsage ;
+    rdfs:range ontolex:LexicalEntry .
+
+aslex:originalPublicationYear a rdf:Property ;
+    rdfs:label "Verified original publication year distinct from witness date"@en ;
+    rdfs:domain dcterms:BibliographicResource ;
+    rdfs:range xsd:gYear .
+
+aslex:period a rdf:Property ;
+    rdfs:label "Historical period category of source"@en ;
+    rdfs:domain dcterms:BibliographicResource ;
+    rdfs:range skos:Concept .
+
+aslex:rootArabicNotation a rdf:Property ;
+    rdfs:label "Arabic consonantal notation (not a claim of etymology)"@en ;
+    rdfs:domain ontolex:LexicalEntry ;
+    rdfs:range rdfs:Literal .
+
+aslex:rootLatinNotation a rdf:Property ;
+    rdfs:label "Latin-script representation of Arabic root/base notation"@en ;
+    rdfs:domain ontolex:LexicalEntry ;
+    rdfs:range rdfs:Literal .
+
+aslex:source a rdf:Property ;
+    rdfs:label "Documentary source of an aggregated usage"@en ;
+    rdfs:domain aslex:SourceUsage ;
+    rdfs:range dcterms:BibliographicResource .
+
+aslex:theme a rdf:Property ;
+    rdfs:label "Thematic domain assigned in source"@en ;
+    rdfs:domain aslex:SourceUsage ;
+    rdfs:range skos:Concept .
+
+<https://w3id.org/aslex/usage/ATT_00001> a aslex:SourceUsage ;
+    aslex:frequency "12"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0001> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00002> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0002> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00003> a aslex:SourceUsage ;
+    aslex:frequency "8"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0003> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00004> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0004> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00005> a aslex:SourceUsage ;
+    aslex:frequency "19"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0005> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00006> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0006> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00007> a aslex:SourceUsage ;
+    aslex:frequency "8"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0007> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00008> a aslex:SourceUsage ;
+    aslex:frequency "9"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0008> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00009> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0009> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00010> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0010> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00011> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0011> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00012> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0012> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00013> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0013> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00014> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0014> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00015> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0015> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00016> a aslex:SourceUsage ;
+    aslex:frequency "6"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0016> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00017> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0017> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00018> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0018> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00019> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0019> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00020> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0020> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00021> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0021> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00022> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0022> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/economic>,
+        <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00025> a aslex:SourceUsage ;
+    aslex:frequency "6"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0022> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00026> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0025> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00027> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0026> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00035> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0034> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00036> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0042> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/explicit> .
+
+<https://w3id.org/aslex/usage/ATT_00038> a aslex:SourceUsage ;
+    aslex:frequency "72"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0022> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00040> a aslex:SourceUsage ;
+    aslex:frequency "16"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0025> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00041> a aslex:SourceUsage ;
+    aslex:frequency "11"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0026> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00045> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0041> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/explicit> .
+
+<https://w3id.org/aslex/usage/ATT_00046> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0042> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/explicit> .
+
+<https://w3id.org/aslex/usage/ATT_00047> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0043> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00048> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0044> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00049> a aslex:SourceUsage ;
+    aslex:frequency "21"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0017> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00050> a aslex:SourceUsage ;
+    aslex:frequency "12"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0045> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00052> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0047> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00053> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0048> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00054> a aslex:SourceUsage ;
+    aslex:frequency "8"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0049> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/economic>,
+        <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00055> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0050> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00056> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0051> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00059> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0043> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00060> a aslex:SourceUsage ;
+    aslex:frequency "9"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0054> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00061> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0055> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00062> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0028> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00063> a aslex:SourceUsage ;
+    aslex:frequency "6"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0029> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00064> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0056> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00065> a aslex:SourceUsage ;
+    aslex:frequency "6"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0028> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00066> a aslex:SourceUsage ;
+    aslex:frequency "24"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0029> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00068> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0058> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_006> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00069> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0001> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00070> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0002> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00071> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0003> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00072> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0001> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00073> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0002> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00074> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0059> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_007> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00075> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0029> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_007> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00076> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0004> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00077> a aslex:SourceUsage ;
+    aslex:frequency "6"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0005> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00078> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0006> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00079> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0007> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00080> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0008> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00081> a aslex:SourceUsage ;
+    aslex:frequency "8"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0009> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00082> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0010> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00083> a aslex:SourceUsage ;
+    aslex:frequency "23"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0011> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00084> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0012> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00085> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0013> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00086> a aslex:SourceUsage ;
+    aslex:frequency "9"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0014> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00087> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0015> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00088> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0003> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00089> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0004> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00090> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0005> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00091> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0006> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00092> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0007> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00093> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0008> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00094> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0009> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00095> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0010> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00096> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0011> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00097> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0012> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00098> a aslex:SourceUsage ;
+    aslex:frequency "23"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0013> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00099> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0014> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00100> a aslex:SourceUsage ;
+    aslex:frequency "10"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0015> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00101> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0016> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_001> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00102> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0016> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00103> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0017> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00104> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0018> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00105> a aslex:SourceUsage ;
+    aslex:frequency "12"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0019> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00106> a aslex:SourceUsage ;
+    aslex:frequency "6"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0020> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00107> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0021> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00108> a aslex:SourceUsage ;
+    aslex:frequency "13"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0013> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00109> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0017> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00110> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0018> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00111> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0011> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00112> a aslex:SourceUsage ;
+    aslex:frequency "12"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0019> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00113> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0020> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00114> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0021> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00115> a aslex:SourceUsage ;
+    aslex:frequency "11"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0014> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00116> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0022> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00117> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0001> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00118> a aslex:SourceUsage ;
+    aslex:frequency "6"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0002> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_002> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00119> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0022> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00120> a aslex:SourceUsage ;
+    aslex:frequency "14"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0022> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic>,
+        <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00121> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0001> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00122> a aslex:SourceUsage ;
+    aslex:frequency "9"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0002> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00123> a aslex:SourceUsage ;
+    aslex:frequency "53"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0022> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic>,
+        <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00124> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0001> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00125> a aslex:SourceUsage ;
+    aslex:frequency "7"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0002> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00126> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/IT_0023> ;
+    aslex:source <https://w3id.org/aslex/source/IT_SRC_005> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00127> a aslex:SourceUsage ;
+    aslex:frequency "1188"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0023> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic>,
+        <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00128> a aslex:SourceUsage ;
+    aslex:frequency "973"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0024> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/explicit> .
+
+<https://w3id.org/aslex/usage/ATT_00129> a aslex:SourceUsage ;
+    aslex:frequency "44"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0025> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/explicit> .
+
+<https://w3id.org/aslex/usage/ATT_00130> a aslex:SourceUsage ;
+    aslex:frequency "61"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0001> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00131> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0026> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00132> a aslex:SourceUsage ;
+    aslex:frequency "26"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0027> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00133> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0028> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00134> a aslex:SourceUsage ;
+    aslex:frequency "10"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0029> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00135> a aslex:SourceUsage ;
+    aslex:frequency "51"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0030> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00136> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0020> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00137> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0032> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00138> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0033> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00139> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0034> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00140> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0035> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/explicit> .
+
+<https://w3id.org/aslex/usage/ATT_00141> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0036> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00142> a aslex:SourceUsage ;
+    aslex:frequency "5"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0037> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00143> a aslex:SourceUsage ;
+    aslex:frequency "3"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0014> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00144> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0022> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00145> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0016> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00146> a aslex:SourceUsage ;
+    aslex:frequency "59"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0041> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00147> a aslex:SourceUsage ;
+    aslex:frequency "39"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0042> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/explicit> .
+
+<https://w3id.org/aslex/usage/ATT_00148> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0043> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00149> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0044> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00152> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0047> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00153> a aslex:SourceUsage ;
+    aslex:frequency "4"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0048> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00154> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0049> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/economic> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00161> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0056> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00162> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0057> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00165> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0060> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00166> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0061> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00167> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0062> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00168> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0063> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00172> a aslex:SourceUsage ;
+    aslex:frequency "2"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0067> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00173> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0068> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00174> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0069> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00177> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0072> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00191> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0086> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00193> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0088> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00194> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0089> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00202> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0097> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00203> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0098> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_003> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00244> a aslex:SourceUsage ;
+    aslex:frequency "41"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0023> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_009> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic>,
+        <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00245> a aslex:SourceUsage ;
+    aslex:frequency "13"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0023> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_010> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/political> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00246> a aslex:SourceUsage ;
+    aslex:frequency "41"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/EN_0023> ;
+    aslex:source <https://w3id.org/aslex/source/EN_SRC_011> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/biological>,
+        <https://w3id.org/aslex/concept/theme/economic>,
+        <https://w3id.org/aslex/concept/theme/political>,
+        <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+<https://w3id.org/aslex/usage/ATT_00248> a aslex:SourceUsage ;
+    aslex:frequency "1"^^xsd:nonNegativeInteger ;
+    aslex:lexicalEntry <https://w3id.org/aslex/entry/AR_0061> ;
+    aslex:source <https://w3id.org/aslex/source/AR_SRC_004> ;
+    aslex:theme <https://w3id.org/aslex/concept/theme/religious> ;
+    aslex:usageType <https://w3id.org/aslex/concept/usage-type/contextual> .
+
+aslex:usageType a rdf:Property ;
+    rdfs:label "Contextual or explicit classification in source"@en ;
+    rdfs:domain aslex:SourceUsage ;
+    rdfs:range skos:Concept .
+
+<https://w3id.org/aslex/entry/AR_0001> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "كيد"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0001/canonical> ;
+    aslex:englishGloss "deceit; plotting"@en ;
+    aslex:rootArabicNotation "ك - ي - د"@ar ;
+    aslex:rootLatinNotation "k-y-d"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0002> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "كائد"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0002/canonical> ;
+    aslex:englishGloss "plotter; schemer"@en ;
+    aslex:rootArabicNotation "ك - ي - د"@ar ;
+    aslex:rootLatinNotation "k-y-d"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0003> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "دسّ"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0003/canonical> ;
+    aslex:englishGloss "secret insertion; insinuation"@en ;
+    aslex:rootArabicNotation "د - س - س"@ar ;
+    aslex:rootLatinNotation "d-s-s"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0004> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "دسيسة"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0004/canonical> ;
+    aslex:englishGloss "intrigue; plot"@en ;
+    aslex:rootArabicNotation "د - س - س"@ar ;
+    aslex:rootLatinNotation "d-s-s"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0005> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "عدو"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0005/canonical> ;
+    aslex:englishGloss "enemy"@en ;
+    aslex:rootArabicNotation "ع - د - و"@ar ;
+    aslex:rootLatinNotation "ʿ-d-w"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0006> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "عداوة"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0006/canonical> ;
+    aslex:englishGloss "enmity"@en ;
+    aslex:rootArabicNotation "ع - د - و"@ar ;
+    aslex:rootLatinNotation "ʿ-d-w"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0007> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "عداء"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0007/canonical> ;
+    aslex:englishGloss "hostility"@en ;
+    aslex:rootArabicNotation "ع - د - و"@ar ;
+    aslex:rootLatinNotation "ʿ-d-w"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0008> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "حقد"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0008/canonical> ;
+    aslex:englishGloss "hatred; rancour"@en ;
+    aslex:rootArabicNotation "ح - ق - د"@ar ;
+    aslex:rootLatinNotation "ḥ-q-d"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0009> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "إفساد"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0009/canonical> ;
+    aslex:englishGloss "corruption; corrupting activity"@en ;
+    aslex:rootArabicNotation "ف - س - د"@ar ;
+    aslex:rootLatinNotation "f-s-d"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0010> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "تشكيك"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0010/canonical> ;
+    aslex:englishGloss "sowing doubt"@en ;
+    aslex:rootArabicNotation "ش - ك - ك"@ar ;
+    aslex:rootLatinNotation "sh-k-k"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0011> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "شكّ"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0011/canonical> ;
+    aslex:englishGloss "doubt"@en ;
+    aslex:rootArabicNotation "ش - ك - ك"@ar ;
+    aslex:rootLatinNotation "sh-k-k"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0012> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "خداع"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0012/canonical> ;
+    aslex:englishGloss "deception"@en ;
+    aslex:rootArabicNotation "خ - د - ع"@ar ;
+    aslex:rootLatinNotation "kh-d-ʿ"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0013> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "خدعة"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0013/canonical> ;
+    aslex:englishGloss "trick; deceit"@en ;
+    aslex:rootArabicNotation "خ - د - ع"@ar ;
+    aslex:rootLatinNotation "kh-d-ʿ"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0014> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "خديعة"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0014/canonical> ;
+    aslex:englishGloss "deceit; fraud"@en ;
+    aslex:rootArabicNotation "خ - د - ع"@ar ;
+    aslex:rootLatinNotation "kh-d-ʿ"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0015> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "تحريف"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0015/canonical> ;
+    aslex:englishGloss "distortion; falsification"@en ;
+    aslex:rootArabicNotation "ح - ر - ف"@ar ;
+    aslex:rootLatinNotation "ḥ-r-f"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0016> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "مكر"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0016/canonical> ;
+    aslex:englishGloss "malicious cunning; plotting"@en ;
+    aslex:rootArabicNotation "م - ك - ر"@ar ;
+    aslex:rootLatinNotation "m-k-r"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0018> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "لؤم"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0018/canonical> ;
+    aslex:englishGloss "baseness; moral depravity"@en ;
+    aslex:rootArabicNotation "ل - ء - م"@ar ;
+    aslex:rootLatinNotation "l-ʾ-m"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0019> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "ضغن"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0019/canonical> ;
+    aslex:englishGloss "resentment; grudge"@en ;
+    aslex:rootArabicNotation "ض - غ - ن"@ar ;
+    aslex:rootLatinNotation "ḍ-gh-n"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0020> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "نفاق"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0020/canonical> ;
+    aslex:englishGloss "hypocrisy"@en ;
+    aslex:rootArabicNotation "ن - ف - ق"@ar ;
+    aslex:rootLatinNotation "n-f-q"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0021> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "منافق"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0021/canonical> ;
+    aslex:englishGloss "hypocrite"@en ;
+    aslex:rootArabicNotation "ن - ف - ق"@ar ;
+    aslex:rootLatinNotation "n-f-q"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0034> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "خيبر"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0034/canonical> ;
+    aslex:englishGloss "Khaybar"@en ;
+    aslex:rootArabicNotation "خ - ي - ب - ر"@ar ;
+    aslex:rootLatinNotation "kh-y-b-r"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0041> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "قتلة الأنبياء"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0041/canonical> ;
+    aslex:englishGloss "killers of the prophets"@en .
+
+<https://w3id.org/aslex/entry/AR_0044> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "محفل ماسوني"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0044/canonical> ;
+    aslex:englishGloss "Masonic lodge"@en .
+
+<https://w3id.org/aslex/entry/AR_0045> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "أفعى"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0045/canonical> ;
+    aslex:englishGloss "viper; venomous snake"@en ;
+    aslex:rootArabicNotation "ف - ع - و"@ar ;
+    aslex:rootLatinNotation "f-ʿ-w"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0047> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "مسيح كاذب"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0047/canonical> ;
+    aslex:englishGloss "false Messiah"@en .
+
+<https://w3id.org/aslex/entry/AR_0048> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "شيطاني"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0048/canonical> ;
+    aslex:englishGloss "diabolical; satanic"@en ;
+    aslex:rootArabicNotation "ش - ي - ط - ن"@ar ;
+    aslex:rootLatinNotation "sh-y-ṭ-n"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0049> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "اليهودية العالمية"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0049/canonical> ;
+    aslex:englishGloss "world Jewry"@en .
+
+<https://w3id.org/aslex/entry/AR_0050> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "مرض"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0050/canonical> ;
+    aslex:englishGloss "disease"@en ;
+    aslex:rootArabicNotation "م - ر - ض"@ar ;
+    aslex:rootLatinNotation "m-r-ḍ"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0051> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "طفيلي"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0051/canonical> ;
+    aslex:englishGloss "parasite"@en ;
+    aslex:rootArabicNotation "ط - ف - ل"@ar ;
+    aslex:rootLatinNotation "ṭ-f-l"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0054> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "عرق"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0054/canonical> ;
+    aslex:englishGloss "race"@en ;
+    aslex:rootArabicNotation "ع - ر - ق"@ar ;
+    aslex:rootLatinNotation "ʿ-r-q"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0055> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "سم"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0055/canonical> ;
+    aslex:englishGloss "poison"@en ;
+    aslex:rootArabicNotation "س - م - م"@ar ;
+    aslex:rootLatinNotation "s-m-m"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0056> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "مختار"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0056/canonical> ;
+    aslex:englishGloss "chosen; elected"@en ;
+    aslex:rootArabicNotation "خ - ي - ر"@ar ;
+    aslex:rootLatinNotation "kh-y-r"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0058> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "ماسونية"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0058/canonical> ;
+    aslex:englishGloss "Freemasonry"@en .
+
+<https://w3id.org/aslex/entry/AR_0059> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "صهيونية"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0059/canonical> ;
+    aslex:englishGloss "Zionism"@en .
+
+<https://w3id.org/aslex/entry/AR_0061> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "يهودية"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0061/canonical> ;
+    aslex:englishGloss "Jewish collectivity / Jewishness (contextual nominal use)"@en .
+
+<https://w3id.org/aslex/entry/EN_0002> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Zionism"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0002/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0003> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "devil"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0003/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0004> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "international jew"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0004/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0005> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "international World-Jew"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0005/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0006> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "disease"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0006/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0007> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "freemasonry"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0007/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0008> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "parasite"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0008/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0009> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "pestilence"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0009/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0010> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "plague"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0010/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0012> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "chosen race"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0012/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0013> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "race"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0013/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0015> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "poison"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0015/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0017> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "chosen"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0017/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0018> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "elected"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0018/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0019> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "masonic lodge"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0019/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0021> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "conspiracy"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0021/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0024> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "kike"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0024/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0025> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "yid"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0025/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0026> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "zionazi"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0026/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0027> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "globalist"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0027/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0028> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "cabal"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0028/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0029> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Israhell"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0029/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0030> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Satan"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0030/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0032> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "greedy"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0032/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0033> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Shylock"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0033/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0034> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "blood libel"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0034/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0035> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "the happy merchant"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0035/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0036> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "hooked nose"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0036/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0037> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "soap"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0037/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0041> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "ZOG"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0041/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0042> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "holohoax"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0042/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0043> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Jewish parasites"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0043/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0044> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Zionist Occupied Government"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0044/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0047> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Jewish conspiracy"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0047/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0048> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Jewish banker"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0048/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0049> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Zionist bankers"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0049/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0056> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Protocols of the Elders of Zion"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0056/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0057> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Learned Elders of Zion"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0057/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0060> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "JEW WORLD ORDER"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0060/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0061> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Zionist deep state"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0061/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0062> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "NWO JEWS"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0062/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0063> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Jewish owned media"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0063/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0067> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Jewish run media"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0067/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0068> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "jewish controlled media"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0068/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0069> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "JEW AGENDA"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0069/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0072> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "JEWISH RUN society"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0072/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0086> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Jewish run communists"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0086/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0088> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "Jewish Deep State"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0088/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0089> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "jew controlled government"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0089/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0097> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "JEWISH PLOT"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0097/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0098> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "zionist jew puppet"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0098/canonical> .
+
+<https://w3id.org/aslex/entry/IT_0003> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "sionismo"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0003/canonical> ;
+    aslex:englishGloss "Zionism"@en .
+
+<https://w3id.org/aslex/entry/IT_0004> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "diavolo"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0004/canonical> ;
+    aslex:englishGloss "devil"@en .
+
+<https://w3id.org/aslex/entry/IT_0005> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "ebreo internazionale"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0005/canonical> ;
+    aslex:englishGloss "international Jew"@en .
+
+<https://w3id.org/aslex/entry/IT_0006> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "malattia"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0006/canonical> ;
+    aslex:englishGloss "disease"@en .
+
+<https://w3id.org/aslex/entry/IT_0007> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "massoneria"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0007/canonical> ;
+    aslex:englishGloss "Freemasonry"@en .
+
+<https://w3id.org/aslex/entry/IT_0008> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "parassita"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0008/canonical> ;
+    aslex:englishGloss "parasite"@en .
+
+<https://w3id.org/aslex/entry/IT_0009> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "peste"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0009/canonical> ;
+    aslex:englishGloss "plague"@en .
+
+<https://w3id.org/aslex/entry/IT_0010> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "popolo eletto"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0010/canonical> ;
+    aslex:englishGloss "chosen people"@en .
+
+<https://w3id.org/aslex/entry/IT_0011> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "razza"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0011/canonical> ;
+    aslex:englishGloss "race"@en .
+
+<https://w3id.org/aslex/entry/IT_0012> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "razza eletta"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0012/canonical> ;
+    aslex:englishGloss "chosen race"@en .
+
+<https://w3id.org/aslex/entry/IT_0014> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "veleno"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0014/canonical> ;
+    aslex:englishGloss "poison"@en .
+
+<https://w3id.org/aslex/entry/IT_0015> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "vipera"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0015/canonical> ;
+    aslex:englishGloss "viper"@en .
+
+<https://w3id.org/aslex/entry/IT_0016> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "prescelto"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0016/canonical> ;
+    aslex:englishGloss "chosen; selected"@en .
+
+<https://w3id.org/aslex/entry/IT_0017> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "eletto"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0017/canonical> ;
+    aslex:englishGloss "elected; chosen"@en .
+
+<https://w3id.org/aslex/entry/IT_0018> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "popolo prediletto"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0018/canonical> ;
+    aslex:englishGloss "favoured people"@en .
+
+<https://w3id.org/aslex/entry/IT_0019> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "loggia massonica"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0019/canonical> ;
+    aslex:englishGloss "Masonic lodge"@en .
+
+<https://w3id.org/aslex/entry/IT_0020> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "anticristo"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0020/canonical> ;
+    aslex:englishGloss "Antichrist"@en .
+
+<https://w3id.org/aslex/entry/IT_0021> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "cospirazione"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0021/canonical> ;
+    aslex:englishGloss "conspiracy"@en .
+
+<https://w3id.org/aslex/entry/IT_0023> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Israhell"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0023/canonical> ;
+    aslex:englishGloss "Israel + hell (derogatory blend)"@en .
+
+<https://w3id.org/aslex/form/AR_0001/canonical> a ontolex:Form ;
+    ontolex:representation "kayd"@ar-Latn ;
+    ontolex:writtenRep "كيد"@ar .
+
+<https://w3id.org/aslex/form/AR_0002/canonical> a ontolex:Form ;
+    ontolex:representation "kāʾid"@ar-Latn ;
+    ontolex:writtenRep "كائد"@ar .
+
+<https://w3id.org/aslex/form/AR_0003/canonical> a ontolex:Form ;
+    ontolex:representation "dass"@ar-Latn ;
+    ontolex:writtenRep "دسّ"@ar .
+
+<https://w3id.org/aslex/form/AR_0004/canonical> a ontolex:Form ;
+    ontolex:representation "dasīsa"@ar-Latn ;
+    ontolex:writtenRep "دسيسة"@ar .
+
+<https://w3id.org/aslex/form/AR_0005/canonical> a ontolex:Form ;
+    ontolex:representation "ʿaduww"@ar-Latn ;
+    ontolex:writtenRep "عدو"@ar .
+
+<https://w3id.org/aslex/form/AR_0006/canonical> a ontolex:Form ;
+    ontolex:representation "ʿadāwa"@ar-Latn ;
+    ontolex:writtenRep "عداوة"@ar .
+
+<https://w3id.org/aslex/form/AR_0007/canonical> a ontolex:Form ;
+    ontolex:representation "ʿadāʾ"@ar-Latn ;
+    ontolex:writtenRep "عداء"@ar .
+
+<https://w3id.org/aslex/form/AR_0008/canonical> a ontolex:Form ;
+    ontolex:representation "ḥiqd"@ar-Latn ;
+    ontolex:writtenRep "حقد"@ar .
+
+<https://w3id.org/aslex/form/AR_0009/canonical> a ontolex:Form ;
+    ontolex:representation "ifsād"@ar-Latn ;
+    ontolex:writtenRep "إفساد"@ar .
+
+<https://w3id.org/aslex/form/AR_0010/canonical> a ontolex:Form ;
+    ontolex:representation "tashkīk"@ar-Latn ;
+    ontolex:writtenRep "تشكيك"@ar .
+
+<https://w3id.org/aslex/form/AR_0011/canonical> a ontolex:Form ;
+    ontolex:representation "shakk"@ar-Latn ;
+    ontolex:writtenRep "شكّ"@ar .
+
+<https://w3id.org/aslex/form/AR_0012/canonical> a ontolex:Form ;
+    ontolex:representation "khidāʿ"@ar-Latn ;
+    ontolex:writtenRep "خداع"@ar .
+
+<https://w3id.org/aslex/form/AR_0013/canonical> a ontolex:Form ;
+    ontolex:representation "khudʿa"@ar-Latn ;
+    ontolex:writtenRep "خدعة"@ar .
+
+<https://w3id.org/aslex/form/AR_0014/canonical> a ontolex:Form ;
+    ontolex:representation "khadīʿa"@ar-Latn ;
+    ontolex:writtenRep "خديعة"@ar .
+
+<https://w3id.org/aslex/form/AR_0015/canonical> a ontolex:Form ;
+    ontolex:representation "taḥrīf"@ar-Latn ;
+    ontolex:writtenRep "تحريف"@ar .
+
+<https://w3id.org/aslex/form/AR_0016/canonical> a ontolex:Form ;
+    ontolex:representation "makr"@ar-Latn ;
+    ontolex:writtenRep "مكر"@ar .
+
+<https://w3id.org/aslex/form/AR_0017/canonical> a ontolex:Form ;
+    ontolex:representation "muʾāmara"@ar-Latn ;
+    ontolex:writtenRep "مؤامرة"@ar .
+
+<https://w3id.org/aslex/form/AR_0018/canonical> a ontolex:Form ;
+    ontolex:representation "luʾm"@ar-Latn ;
+    ontolex:writtenRep "لؤم"@ar .
+
+<https://w3id.org/aslex/form/AR_0019/canonical> a ontolex:Form ;
+    ontolex:representation "ḍighn"@ar-Latn ;
+    ontolex:writtenRep "ضغن"@ar .
+
+<https://w3id.org/aslex/form/AR_0020/canonical> a ontolex:Form ;
+    ontolex:representation "nifāq"@ar-Latn ;
+    ontolex:writtenRep "نفاق"@ar .
+
+<https://w3id.org/aslex/form/AR_0021/canonical> a ontolex:Form ;
+    ontolex:representation "munāfiq"@ar-Latn ;
+    ontolex:writtenRep "منافق"@ar .
+
+<https://w3id.org/aslex/form/AR_0022/canonical> a ontolex:Form ;
+    ontolex:representation "yahūd"@ar-Latn ;
+    ontolex:writtenRep "يهود"@ar .
+
+<https://w3id.org/aslex/form/AR_0025/canonical> a ontolex:Form ;
+    ontolex:representation "yahūdī"@ar-Latn ;
+    ontolex:writtenRep "يهودي"@ar .
+
+<https://w3id.org/aslex/form/AR_0026/canonical> a ontolex:Form ;
+    ontolex:representation "yahūdī"@ar-Latn ;
+    ontolex:writtenRep "يهودي"@ar .
+
+<https://w3id.org/aslex/form/AR_0028/canonical> a ontolex:Form ;
+    ontolex:representation "ṣahyūnī"@ar-Latn ;
+    ontolex:writtenRep "صهيوني"@ar .
+
+<https://w3id.org/aslex/form/AR_0029/canonical> a ontolex:Form ;
+    ontolex:representation "ṣahyūnī"@ar-Latn ;
+    ontolex:writtenRep "صهيوني"@ar .
+
+<https://w3id.org/aslex/form/AR_0034/canonical> a ontolex:Form ;
+    ontolex:representation "Khaybar"@ar-Latn ;
+    ontolex:writtenRep "خيبر"@ar .
+
+<https://w3id.org/aslex/form/AR_0041/canonical> a ontolex:Form ;
+    ontolex:representation "qatalat al-anbiyāʾ"@ar-Latn ;
+    ontolex:writtenRep "قتلة الأنبياء"@ar .
+
+<https://w3id.org/aslex/form/AR_0042/canonical> a ontolex:Form ;
+    ontolex:representation "aḥfād al-qirada wa-l-khanāzīr"@ar-Latn ;
+    ontolex:writtenRep "أحفاد القردة والخنازير"@ar .
+
+<https://w3id.org/aslex/form/AR_0043/canonical> a ontolex:Form ;
+    ontolex:representation "ash-shaʿb al-mukhtār"@ar-Latn ;
+    ontolex:writtenRep "الشعب المختار"@ar .
+
+<https://w3id.org/aslex/form/AR_0044/canonical> a ontolex:Form ;
+    ontolex:representation "maḥfil māsūnī"@ar-Latn ;
+    ontolex:writtenRep "محفل ماسوني"@ar .
+
+<https://w3id.org/aslex/form/AR_0045/canonical> a ontolex:Form ;
+    ontolex:representation "ʾafʿā"@ar-Latn ;
+    ontolex:writtenRep "أفعى"@ar .
+
+<https://w3id.org/aslex/form/AR_0047/canonical> a ontolex:Form ;
+    ontolex:representation "masīḥ kādhib"@ar-Latn ;
+    ontolex:writtenRep "مسيح كاذب"@ar .
+
+<https://w3id.org/aslex/form/AR_0048/canonical> a ontolex:Form ;
+    ontolex:representation "shayṭānī"@ar-Latn ;
+    ontolex:writtenRep "شيطاني"@ar .
+
+<https://w3id.org/aslex/form/AR_0049/canonical> a ontolex:Form ;
+    ontolex:representation "al-yahūdiyya al-ʿālamiyya"@ar-Latn ;
+    ontolex:writtenRep "اليهودية العالمية"@ar .
+
+<https://w3id.org/aslex/form/AR_0050/canonical> a ontolex:Form ;
+    ontolex:representation "maraḍ"@ar-Latn ;
+    ontolex:writtenRep "مرض"@ar .
+
+<https://w3id.org/aslex/form/AR_0051/canonical> a ontolex:Form ;
+    ontolex:representation "ṭufaylī"@ar-Latn ;
+    ontolex:writtenRep "طفيلي"@ar .
+
+<https://w3id.org/aslex/form/AR_0054/canonical> a ontolex:Form ;
+    ontolex:representation "ʿirq"@ar-Latn ;
+    ontolex:writtenRep "عرق"@ar .
+
+<https://w3id.org/aslex/form/AR_0055/canonical> a ontolex:Form ;
+    ontolex:representation "samm"@ar-Latn ;
+    ontolex:writtenRep "سم"@ar .
+
+<https://w3id.org/aslex/form/AR_0056/canonical> a ontolex:Form ;
+    ontolex:representation "mukhtār"@ar-Latn ;
+    ontolex:writtenRep "مختار"@ar .
+
+<https://w3id.org/aslex/form/AR_0058/canonical> a ontolex:Form ;
+    ontolex:representation "māsūniyya"@ar-Latn ;
+    ontolex:writtenRep "ماسونية"@ar .
+
+<https://w3id.org/aslex/form/AR_0059/canonical> a ontolex:Form ;
+    ontolex:representation "ṣahyūniyya"@ar-Latn ;
+    ontolex:writtenRep "صهيونية"@ar .
+
+<https://w3id.org/aslex/form/AR_0061/canonical> a ontolex:Form ;
+    ontolex:representation "yahūdiyya"@ar-Latn ;
+    ontolex:writtenRep "يهودية"@ar .
+
+<https://w3id.org/aslex/form/EN_0001/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Zionist"@en .
+
+<https://w3id.org/aslex/form/EN_0002/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Zionism"@en .
+
+<https://w3id.org/aslex/form/EN_0003/canonical> a ontolex:Form ;
+    ontolex:writtenRep "devil"@en .
+
+<https://w3id.org/aslex/form/EN_0004/canonical> a ontolex:Form ;
+    ontolex:writtenRep "international jew"@en .
+
+<https://w3id.org/aslex/form/EN_0005/canonical> a ontolex:Form ;
+    ontolex:writtenRep "international World-Jew"@en .
+
+<https://w3id.org/aslex/form/EN_0006/canonical> a ontolex:Form ;
+    ontolex:writtenRep "disease"@en .
+
+<https://w3id.org/aslex/form/EN_0007/canonical> a ontolex:Form ;
+    ontolex:writtenRep "freemasonry"@en .
+
+<https://w3id.org/aslex/form/EN_0008/canonical> a ontolex:Form ;
+    ontolex:writtenRep "parasite"@en .
+
+<https://w3id.org/aslex/form/EN_0009/canonical> a ontolex:Form ;
+    ontolex:writtenRep "pestilence"@en .
+
+<https://w3id.org/aslex/form/EN_0010/canonical> a ontolex:Form ;
+    ontolex:writtenRep "plague"@en .
+
+<https://w3id.org/aslex/form/EN_0011/canonical> a ontolex:Form ;
+    ontolex:writtenRep "chosen people"@en .
+
+<https://w3id.org/aslex/form/EN_0012/canonical> a ontolex:Form ;
+    ontolex:writtenRep "chosen race"@en .
+
+<https://w3id.org/aslex/form/EN_0013/canonical> a ontolex:Form ;
+    ontolex:writtenRep "race"@en .
+
+<https://w3id.org/aslex/form/EN_0014/canonical> a ontolex:Form ;
+    ontolex:writtenRep "serpent"@en .
+
+<https://w3id.org/aslex/form/EN_0015/canonical> a ontolex:Form ;
+    ontolex:writtenRep "poison"@en .
+
+<https://w3id.org/aslex/form/EN_0016/canonical> a ontolex:Form ;
+    ontolex:writtenRep "viper"@en .
+
+<https://w3id.org/aslex/form/EN_0017/canonical> a ontolex:Form ;
+    ontolex:writtenRep "chosen"@en .
+
+<https://w3id.org/aslex/form/EN_0018/canonical> a ontolex:Form ;
+    ontolex:writtenRep "elected"@en .
+
+<https://w3id.org/aslex/form/EN_0019/canonical> a ontolex:Form ;
+    ontolex:writtenRep "masonic lodge"@en .
+
+<https://w3id.org/aslex/form/EN_0020/canonical> a ontolex:Form ;
+    ontolex:writtenRep "antichrist"@en .
+
+<https://w3id.org/aslex/form/EN_0021/canonical> a ontolex:Form ;
+    ontolex:writtenRep "conspiracy"@en .
+
+<https://w3id.org/aslex/form/EN_0022/canonical> a ontolex:Form ;
+    ontolex:writtenRep "snake"@en .
+
+<https://w3id.org/aslex/form/EN_0023/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jew"@en .
+
+<https://w3id.org/aslex/form/EN_0024/canonical> a ontolex:Form ;
+    ontolex:writtenRep "kike"@en .
+
+<https://w3id.org/aslex/form/EN_0025/canonical> a ontolex:Form ;
+    ontolex:writtenRep "yid"@en .
+
+<https://w3id.org/aslex/form/EN_0026/canonical> a ontolex:Form ;
+    ontolex:writtenRep "zionazi"@en .
+
+<https://w3id.org/aslex/form/EN_0027/canonical> a ontolex:Form ;
+    ontolex:writtenRep "globalist"@en .
+
+<https://w3id.org/aslex/form/EN_0028/canonical> a ontolex:Form ;
+    ontolex:writtenRep "cabal"@en .
+
+<https://w3id.org/aslex/form/EN_0029/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Israhell"@en .
+
+<https://w3id.org/aslex/form/EN_0030/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Satan"@en .
+
+<https://w3id.org/aslex/form/EN_0032/canonical> a ontolex:Form ;
+    ontolex:writtenRep "greedy"@en .
+
+<https://w3id.org/aslex/form/EN_0033/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Shylock"@en .
+
+<https://w3id.org/aslex/form/EN_0034/canonical> a ontolex:Form ;
+    ontolex:writtenRep "blood libel"@en .
+
+<https://w3id.org/aslex/form/EN_0035/canonical> a ontolex:Form ;
+    ontolex:writtenRep "the happy merchant"@en .
+
+<https://w3id.org/aslex/form/EN_0036/canonical> a ontolex:Form ;
+    ontolex:writtenRep "hooked nose"@en .
+
+<https://w3id.org/aslex/form/EN_0037/canonical> a ontolex:Form ;
+    ontolex:writtenRep "soap"@en .
+
+<https://w3id.org/aslex/form/EN_0041/canonical> a ontolex:Form ;
+    ontolex:writtenRep "ZOG"@en .
+
+<https://w3id.org/aslex/form/EN_0042/canonical> a ontolex:Form ;
+    ontolex:writtenRep "holohoax"@en .
+
+<https://w3id.org/aslex/form/EN_0043/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jewish parasites"@en .
+
+<https://w3id.org/aslex/form/EN_0044/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Zionist Occupied Government"@en .
+
+<https://w3id.org/aslex/form/EN_0047/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jewish conspiracy"@en .
+
+<https://w3id.org/aslex/form/EN_0048/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jewish banker"@en .
+
+<https://w3id.org/aslex/form/EN_0049/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Zionist bankers"@en .
+
+<https://w3id.org/aslex/form/EN_0056/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Protocols of the Elders of Zion"@en .
+
+<https://w3id.org/aslex/form/EN_0057/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Learned Elders of Zion"@en .
+
+<https://w3id.org/aslex/form/EN_0060/canonical> a ontolex:Form ;
+    ontolex:writtenRep "JEW WORLD ORDER"@en .
+
+<https://w3id.org/aslex/form/EN_0061/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Zionist deep state"@en .
+
+<https://w3id.org/aslex/form/EN_0062/canonical> a ontolex:Form ;
+    ontolex:writtenRep "NWO JEWS"@en .
+
+<https://w3id.org/aslex/form/EN_0063/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jewish owned media"@en .
+
+<https://w3id.org/aslex/form/EN_0067/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jewish run media"@en .
+
+<https://w3id.org/aslex/form/EN_0068/canonical> a ontolex:Form ;
+    ontolex:writtenRep "jewish controlled media"@en .
+
+<https://w3id.org/aslex/form/EN_0069/canonical> a ontolex:Form ;
+    ontolex:writtenRep "JEW AGENDA"@en .
+
+<https://w3id.org/aslex/form/EN_0072/canonical> a ontolex:Form ;
+    ontolex:writtenRep "JEWISH RUN society"@en .
+
+<https://w3id.org/aslex/form/EN_0086/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jewish run communists"@en .
+
+<https://w3id.org/aslex/form/EN_0088/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Jewish Deep State"@en .
+
+<https://w3id.org/aslex/form/EN_0089/canonical> a ontolex:Form ;
+    ontolex:writtenRep "jew controlled government"@en .
+
+<https://w3id.org/aslex/form/EN_0097/canonical> a ontolex:Form ;
+    ontolex:writtenRep "JEWISH PLOT"@en .
+
+<https://w3id.org/aslex/form/EN_0098/canonical> a ontolex:Form ;
+    ontolex:writtenRep "zionist jew puppet"@en .
+
+<https://w3id.org/aslex/form/IT_0001/canonical> a ontolex:Form ;
+    ontolex:writtenRep "sionista"@it .
+
+<https://w3id.org/aslex/form/IT_0002/canonical> a ontolex:Form ;
+    ontolex:writtenRep "sionista"@it .
+
+<https://w3id.org/aslex/form/IT_0003/canonical> a ontolex:Form ;
+    ontolex:writtenRep "sionismo"@it .
+
+<https://w3id.org/aslex/form/IT_0004/canonical> a ontolex:Form ;
+    ontolex:writtenRep "diavolo"@it .
+
+<https://w3id.org/aslex/form/IT_0005/canonical> a ontolex:Form ;
+    ontolex:writtenRep "ebreo internazionale"@it .
+
+<https://w3id.org/aslex/form/IT_0006/canonical> a ontolex:Form ;
+    ontolex:writtenRep "malattia"@it .
+
+<https://w3id.org/aslex/form/IT_0007/canonical> a ontolex:Form ;
+    ontolex:writtenRep "massoneria"@it .
+
+<https://w3id.org/aslex/form/IT_0008/canonical> a ontolex:Form ;
+    ontolex:writtenRep "parassita"@it .
+
+<https://w3id.org/aslex/form/IT_0009/canonical> a ontolex:Form ;
+    ontolex:writtenRep "peste"@it .
+
+<https://w3id.org/aslex/form/IT_0010/canonical> a ontolex:Form ;
+    ontolex:writtenRep "popolo eletto"@it .
+
+<https://w3id.org/aslex/form/IT_0011/canonical> a ontolex:Form ;
+    ontolex:writtenRep "razza"@it .
+
+<https://w3id.org/aslex/form/IT_0012/canonical> a ontolex:Form ;
+    ontolex:writtenRep "razza eletta"@it .
+
+<https://w3id.org/aslex/form/IT_0013/canonical> a ontolex:Form ;
+    ontolex:writtenRep "serpente"@it .
+
+<https://w3id.org/aslex/form/IT_0014/canonical> a ontolex:Form ;
+    ontolex:writtenRep "veleno"@it .
+
+<https://w3id.org/aslex/form/IT_0015/canonical> a ontolex:Form ;
+    ontolex:writtenRep "vipera"@it .
+
+<https://w3id.org/aslex/form/IT_0016/canonical> a ontolex:Form ;
+    ontolex:writtenRep "prescelto"@it .
+
+<https://w3id.org/aslex/form/IT_0017/canonical> a ontolex:Form ;
+    ontolex:writtenRep "eletto"@it .
+
+<https://w3id.org/aslex/form/IT_0018/canonical> a ontolex:Form ;
+    ontolex:writtenRep "popolo prediletto"@it .
+
+<https://w3id.org/aslex/form/IT_0019/canonical> a ontolex:Form ;
+    ontolex:writtenRep "loggia massonica"@it .
+
+<https://w3id.org/aslex/form/IT_0020/canonical> a ontolex:Form ;
+    ontolex:writtenRep "anticristo"@it .
+
+<https://w3id.org/aslex/form/IT_0021/canonical> a ontolex:Form ;
+    ontolex:writtenRep "cospirazione"@it .
+
+<https://w3id.org/aslex/form/IT_0022/canonical> a ontolex:Form ;
+    ontolex:writtenRep "ebreo"@it .
+
+<https://w3id.org/aslex/form/IT_0023/canonical> a ontolex:Form ;
+    ontolex:writtenRep "Israhell"@it .
+
+<https://w3id.org/aslex/source/AR_SRC_002> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Mubarak, H., Al-Khalifa, H., and Al-Thubaity, A. (2022). Overview of OSACT5 Shared Task on Arabic Offensive Language and Hate Speech Detection. OSACT5 @ LREC 2022, 162–166." ;
+    dcterms:issued "2022"^^xsd:gYear ;
+    dcterms:language "ar" ;
+    dcterms:title "OSACT5 — Arabic Hate Speech 2022 (training split)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "OSACT2022-sharedTask-train.txt, training split" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/source/EN_SRC_009> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Ramponi, Testa, Tonelli, and Jezek (2022). Addressing Religious Hate Online: From Taxonomy Creation to Automated Detection. PeerJ Computer Science 8, e1128." ;
+    dcterms:issued "2022"^^xsd:gYear ;
+    dcterms:language "en" ;
+    dcterms:title "Religious Hate Speech — FBK English (Ramponi et al., 2022), audit Jew/Jews" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "dataset-en.tsv" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/source/EN_SRC_010> a dcterms:BibliographicResource ;
+    dcterms:issued "2024"^^xsd:gYear ;
+    dcterms:language "en" ;
+    dcterms:title "Hate Speech and Bias against Asians, Blacks, Jews, Latines, and Muslims — Jikeli et al., audit Jew" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "ClassData2022and2023.csv (2022 and 2023 cohorts)" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/source/EN_SRC_011> a dcterms:BibliographicResource ;
+    dcterms:issued "2023"^^xsd:gYear ;
+    dcterms:language "en" ;
+    dcterms:title "Antisemitism on Twitter — Jikeli et al., Updated full text, audit Jew" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "Updated_dataset_with_full_text.zip (full-text release)" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/source/IT_SRC_003> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Bosco, Sanguinetti, Dell’Orletta, Poletto, and Tesconi (2018). Overview of the EVALITA 2018 Hate Speech Detection Task." ;
+    dcterms:issued "2018"^^xsd:gYear ;
+    dcterms:language "it" ;
+    dcterms:title "HaSpeeDe 2018 — EVALITA Hate Speech Detection Task (Italian)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "EVALITA 2018, HaSpeeDe task, Twitter/Facebook partitions" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/concept-scheme/period> a skos:ConceptScheme ;
+    dcterms:title "Period"@en .
+
+<https://w3id.org/aslex/concept-scheme/usage-type> a skos:ConceptScheme ;
+    dcterms:title "Usage Type"@en .
+
+<https://w3id.org/aslex/entry/AR_0017> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "مؤامرة"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0017/canonical> ;
+    aslex:englishGloss "conspiracy; plot"@en ;
+    aslex:rootArabicNotation "ء - م - ر"@ar ;
+    aslex:rootLatinNotation "ʾ-m-r"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0025> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "يهودي"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0025/canonical> ;
+    aslex:englishGloss "Jew (noun)"@en ;
+    aslex:rootArabicNotation "ه - و - د"@ar ;
+    aslex:rootLatinNotation "h-w-d"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0026> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "يهودي"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0026/canonical> ;
+    aslex:englishGloss "Jewish (adjective)"@en ;
+    aslex:rootArabicNotation "ه - و - د"@ar ;
+    aslex:rootLatinNotation "h-w-d"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0028> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "صهيوني"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0028/canonical> ;
+    aslex:englishGloss "Zionist (noun)"@en ;
+    aslex:rootArabicNotation "ص - ه - ي - و - ن"@ar ;
+    aslex:rootLatinNotation "ṣ-h-y-w-n"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0042> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "أحفاد القردة والخنازير"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0042/canonical> ;
+    aslex:englishGloss "descendants of monkeys and pigs"@en .
+
+<https://w3id.org/aslex/entry/AR_0043> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "الشعب المختار"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0043/canonical> ;
+    aslex:englishGloss "the chosen people"@en .
+
+<https://w3id.org/aslex/entry/EN_0001> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Zionist"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0001/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0011> a ontolex:LexicalEntry,
+        ontolex:MultiwordExpression ;
+    rdfs:label "chosen people"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0011/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0016> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "viper"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0016/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0020> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "antichrist"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0020/canonical> .
+
+<https://w3id.org/aslex/entry/EN_0022> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "snake"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0022/canonical> .
+
+<https://w3id.org/aslex/entry/IT_0013> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "serpente"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0013/canonical> ;
+    aslex:englishGloss "serpent"@en .
+
+<https://w3id.org/aslex/source/AR_SRC_007> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Adolf Hitler, كفاحي. Translation credited to لويس الحاج (Louis al-Hajj). Noor Book scan, 386 pages; imprint and year of witness not established." ;
+    dcterms:language "ar" ;
+    dcterms:title "Mein Kampf (Arabic) — Louis al-Hajj, Noor Book (386-page witness)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:editionStatement "كفاحي, translation Louis al-Hajj, Noor Book PDF 386 pages, undated; confirmed attestations ATT_00074 (3) and ATT_00075 (1) only" ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/concept-scheme/source-type> a skos:ConceptScheme ;
+    dcterms:title "Source Type"@en .
+
+<https://w3id.org/aslex/entry/AR_0022> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "يهود"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0022/canonical> ;
+    aslex:englishGloss "Jews (plural)"@en ;
+    aslex:rootArabicNotation "ه - و - د"@ar ;
+    aslex:rootLatinNotation "h-w-d"@ar-Latn .
+
+<https://w3id.org/aslex/entry/AR_0029> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "صهيوني"@ar ;
+    dcterms:language "ar" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/AR_0029/canonical> ;
+    aslex:englishGloss "Zionist (adjective)"@en ;
+    aslex:rootArabicNotation "ص - ه - ي - و - ن"@ar ;
+    aslex:rootLatinNotation "ṣ-h-y-w-n"@ar-Latn .
+
+<https://w3id.org/aslex/entry/EN_0014> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "serpent"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0014/canonical> .
+
+<https://w3id.org/aslex/entry/IT_0022> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "ebreo"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0022/canonical> ;
+    aslex:englishGloss "Jew"@en .
+
+<https://w3id.org/aslex/source/IT_SRC_004> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Cinelli, Pelicon, Mozetič, Quattrociocchi, Kralj Novak, and Zollo (2021). Italian YouTube Hate Speech Corpus. CLARIN.SI." ;
+    dcterms:identifier "http://hdl.handle.net/11356/1450" ;
+    dcterms:issued "2021"^^xsd:gYear ;
+    dcterms:language "it" ;
+    dcterms:title "Italian YouTube Hate Speech Corpus" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "IMSyPP_IT_YouTube_comments_train.csv and IMSyPP_IT_YouTube_comments_evaluation.csv" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/concept-scheme/theme> a skos:ConceptScheme ;
+    dcterms:title "Theme"@en .
+
+<https://w3id.org/aslex/entry/EN_0023> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Jew"@en ;
+    dcterms:language "en" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/EN_0023/canonical> .
+
+<https://w3id.org/aslex/entry/IT_0001> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "sionista"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0001/canonical> ;
+    aslex:englishGloss "Zionist (noun)"@en .
+
+<https://w3id.org/aslex/entry/IT_0002> a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "sionista"@it ;
+    dcterms:language "it" ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm <https://w3id.org/aslex/form/IT_0002/canonical> ;
+    aslex:englishGloss "Zionist (adjective)"@en .
+
+<https://w3id.org/aslex/source/IT_SRC_005> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Ramponi, Testa, Tonelli, and Jezek (2022). Addressing Religious Hate Online: From Taxonomy Creation to Automated Detection. PeerJ Computer Science 8, e1128." ;
+    dcterms:issued "2022"^^xsd:gYear ;
+    dcterms:language "it" ;
+    dcterms:title "FBK Religious Hate Speech — dataset italiano" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "religious-hate-speech-dataset/dataset-it.tsv" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/source/AR_SRC_003> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Mulki, H., Haddad, H., Bechikh Ali, C., and Alshabani, H. (2019). L-HSAB: A Levantine Twitter Dataset for Hate Speech and Abusive Language. ALW 2019, 111–118." ;
+    dcterms:issued "2019"^^xsd:gYear ;
+    dcterms:language "ar" ;
+    dcterms:title "L-HSAB — Levantine Hate Speech and Abusive Language (training CSV)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "train (arabo levantino).csv, training split" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/concept/period/20th_century> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/period> ;
+    skos:notation "20th_century" ;
+    skos:prefLabel "Twentieth century"@en .
+
+<https://w3id.org/aslex/concept/source-type/TEXT> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/source-type> ;
+    skos:notation "TEXT" ;
+    skos:prefLabel "Text"@en .
+
+<https://w3id.org/aslex/source/AR_SRC_004> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Haddad, H., Mulki, H., and Oueslati, A. (2019). T-HSAB: A Tunisian Hate Speech and Abusive Dataset. ICALP 2019, CCIS 1108, Springer." ;
+    dcterms:issued "2019"^^xsd:gYear ;
+    dcterms:language "ar" ;
+    dcterms:title "T-HSAB (Arabic)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "T-HSAB.csv, analysed dataset file" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/source/AR_SRC_005> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Muhammad Khalifa al-Tunisi, الخطر اليهودي: بروتوكولات حكماء صهيون, 4th ed., Beirut: Dar al-Kitab al-Arabi, n.d." ;
+    dcterms:language "ar" ;
+    dcterms:title "الخطر اليهودي: بروتوكولات حكماء صهيون — quarta edizione (Arabic)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:editionStatement "Fourth edition; analysed PDF, Protocols section pp. 111–212" ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/source/AR_SRC_006> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Adolf Hitler, كفاحي. Beirut: منشورات المكتبة الأهلية, n.d. (287-page PDF witness; translator and date not established)." ;
+    dcterms:language "ar" ;
+    dcterms:title "Mein Kampf (Arabic) — al-Maktaba al-Ahliyya, Beirut (287-page witness)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:editionStatement "كفاحي, Beirut, al-Maktaba al-Ahliyya, undated; analysed PDF 287 pages (original AR extraction and eight page-cited audited occurrences, plus two legacy records not re-collated)" ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/source/EN_SRC_002> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "The Jewish Peril: Protocols of the Learned Elders of Zion. London: Eyre & Spottiswoode Ltd., 1920. Editorial identification confirmed by project researcher, 2026-11-23; legacy frequencies not fully recollated." ;
+    dcterms:issued "1920"^^xsd:gYear ;
+    dcterms:language "en" ;
+    dcterms:title "The Jewish Peril: Protocols of the Learned Elders of Zion (English)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:editionStatement "London: Eyre & Spottiswoode Ltd., 1920; analysed printed edition confirmed by project researcher" ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/source/IT_SRC_002> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Nilus, Sergyei (a cura di). L'internazionale ebraica: Protocolli dei Savi Anziani di Sion. Versione italiana con appendice. Roma: La Vita Italiana, 1921. SBN LIA0020428." ;
+    dcterms:issued "1921"^^xsd:gYear ;
+    dcterms:language "it" ;
+    dcterms:title "I Protocolli dei Savi Anziani di Sion (Italian)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:editionStatement "Roma: La Vita Italiana, 1921; versione italiana con appendice" ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/concept/period/contemporary> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/period> ;
+    skos:notation "contemporary" ;
+    skos:prefLabel "Contemporary period"@en .
+
+<https://w3id.org/aslex/concept/source-type/DATASET> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/source-type> ;
+    skos:notation "DATASET" ;
+    skos:prefLabel "Dataset"@en .
+
+<https://w3id.org/aslex/concept/theme/economic> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/theme> ;
+    skos:notation "economic" ;
+    skos:prefLabel "Economic"@en .
+
+<https://w3id.org/aslex/source/IT_SRC_001> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Giorgio Galli (ed.), Il Mein Kampf di Adolf Hitler. Le radici della barbarie nazista (2002)." ;
+    dcterms:issued "2002"^^xsd:gYear ;
+    dcterms:language "it" ;
+    dcterms:title "Mein Kampf, edizione italiana curata da Giorgio Galli" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:editionStatement "Kaos, Milano, 2002, first volume Rendiconto" ;
+    aslex:originalPublicationYear "1925"^^xsd:gYear ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/source/EN_SRC_001> a dcterms:BibliographicResource ;
+    dcterms:issued "1939"^^xsd:gYear ;
+    dcterms:language "en" ;
+    dcterms:title "Mein Kampf, translation by James Murphy" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:editionStatement "Hurst and Blackett, 1939; translation attributed to James Murphy" ;
+    aslex:originalPublicationYear "1925"^^xsd:gYear ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/concept/usage-type/explicit> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/usage-type> ;
+    skos:notation "explicit" ;
+    skos:prefLabel "Explicit antisemitic usage"@en .
+
+<https://w3id.org/aslex/source/AR_SRC_001> a dcterms:BibliographicResource ;
+    dcterms:bibliographicCitation "Sayyid Qutb, معركتنا مع اليهود (Maʿrakatunā maʿa al-Yahūd); edition of the analysed excerpt undetermined." ;
+    dcterms:language "ar" ;
+    dcterms:title "La nostra lotta (Arabic)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/TEXT> ;
+    aslex:period <https://w3id.org/aslex/concept/period/20th_century> .
+
+<https://w3id.org/aslex/source/EN_SRC_003> a dcterms:BibliographicResource ;
+    dcterms:issued "2024"^^xsd:gYear ;
+    dcterms:language "en" ;
+    dcterms:title "English Hate Speech Superset (en_hf_102024)" ;
+    dcterms:type <https://w3id.org/aslex/concept/source-type/DATASET> ;
+    aslex:editionStatement "English Hate Speech Superset, en_hf_102024.csv" ;
+    aslex:period <https://w3id.org/aslex/concept/period/contemporary> .
+
+<https://w3id.org/aslex/concept/theme/biological> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/theme> ;
+    skos:notation "biological" ;
+    skos:prefLabel "Biological"@en .
+
+<https://w3id.org/aslex/concept/theme/religious> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/theme> ;
+    skos:notation "religious" ;
+    skos:prefLabel "Religious"@en .
+
+<https://w3id.org/aslex/concept/theme/political> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/theme> ;
+    skos:notation "political" ;
+    skos:prefLabel "Political"@en .
+
+<https://w3id.org/aslex/concept/usage-type/contextual> a skos:Concept ;
+    skos:inScheme <https://w3id.org/aslex/concept-scheme/usage-type> ;
+    skos:notation "contextual" ;
+    skos:prefLabel "Contextually antisemitic usage"@en .
+
