@@ -1,0 +1,13 @@
+PREFIX aslex: <https://w3id.org/aslex/>
+PREFIX ontolex: <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT DISTINCT ?entry ?theme
+WHERE {
+  { SELECT ?entry WHERE {
+      ?entry a ontolex:Word .
+      ?candidate aslex:lexicalEntry ?entry ; aslex:source/aslex:period ?period .
+    } GROUP BY ?entry HAVING (COUNT(DISTINCT ?period) = 2) }
+  ?usage aslex:lexicalEntry ?entry ; aslex:theme/skos:notation ?theme .
+}
+ORDER BY ?entry ?theme
